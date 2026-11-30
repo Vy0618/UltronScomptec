@@ -74,7 +74,9 @@ export function readingEvent(reading, machine) {
     status,
     occurredAt: reading.timestamp,
     time: new Date(reading.timestamp).toLocaleTimeString("pt-BR"),
-    text: `Leitura recebida: ${status}`,
+    text: typeof reading.extra_signals?.simulated_failure?.label === "string"
+      ? `Falha simulada: ${reading.extra_signals.simulated_failure.label}`
+      : `${reading.extra_signals?.source === "simulated" ? "Simulação · " : ""}Leitura recebida: ${status}`,
     isActive: false,
     signalOutputs: reading.signal_outputs || [],
   };

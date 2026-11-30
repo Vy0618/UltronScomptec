@@ -40,6 +40,48 @@ def send(client, machine, states, **options):
     return client.post('/api/events', json={'machine_id': machine['id'], 'states': states, **options})
 
 
+def test_failure_distribution_counts_occurrences_and_filters_machine_and_period(event_api):
+    client, _, machine, current = event_api
+    other = client.post('/api/cncs', json={'name': 'Outra máquina'}).json()
+    def failure(target, states, occurrence, age=0):
+        return send(client, target, states,
+                    timestamp=(current[0] - timedelta(days=age)).isoformat(),
+                    extra_signals={'simulated_failure': {'type': 'ignored-label', 'occurrence_id': occurrence}})
+    failure(machine, {'alarme': True}, 'one')
+    failure(machine, {'alarme': True}, 'one')  # Heartbeat is not another occurrence.
+    failure(machine, {'emergencia': True}, 'two', 10)
+    failure(machine, {'ativo': True, 'inativo': True}, 'old', 31)
+    failure(other, {'ativo': True, 'inativo': True}, 'other')
+    send(client, machine, {'alarme': True})  # Unclassified telemetry is excluded.
+    for malformed in (None, [], {'type': 'alarm'}, {'type': 'drive', 'occurrence_id': []}):
+        send(client, machine, {'alarme': True}, extra_signals={'simulated_failure': malformed})
+    failure(machine, {'porta_aberta': True, 'inativo': True}, 'not-a-fault')
+    path = f"/api/cncs/{machine['id']}/failure-distribution"
+    result = client.get(path).json()
+    assert result['total'] == 2
+    assert result['simulated'] is True
+    assert {item['type']: item['percent'] for item in result['items']} == {'alarm': 50, 'emergency': 50}
+    recent = client.get(path, params={'days': 7}).json()
+    assert recent['total'] == 1
+    assert recent['items'][0]['percent'] == 100
+    failure(machine, {'emergencia': True, 'porta_aberta': True}, 'new')
+    assert client.get(path).json()['total'] == 3
+    assert client.get(path, params={'days': 0}).status_code == 422
+    assert client.get('/api/cncs/missing/failure-distribution').status_code == 404
+
+
+def test_failure_distribution_empty_and_not_limited_to_history_page(event_api):
+    client, db, machine, current = event_api
+    path = f"/api/cncs/{machine['id']}/failure-distribution"
+    assert client.get(path).json()['items'] == []
+    for index in range(501):
+        db.add(MachineEvent(machine_id=machine['id'], timestamp=current[0], received_at=current[0],
+                            machine_active=False, digital_signals={'alarme': True}, analog_signals={},
+                            extra_signals={'simulated_failure': {'type': 'alarm', 'occurrence_id': str(index)}}))
+    db.commit()
+    assert client.get(path).json()['total'] == 501
+
+
 def test_bulk_status_matches_individual_status_and_uses_constant_queries(event_api):
     from sqlalchemy import event
     client, db, machine, current = event_api

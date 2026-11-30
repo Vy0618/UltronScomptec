@@ -21,6 +21,7 @@ const BASE_URL = resolveApiBase(
 );
 const SIMULATED_DELAY = 250;
 export const USE_MOCKS = import.meta.env.VITE_USE_MOCKS === "true";
+export const STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === "true";
 
 function friendlyApiMessage(message) {
   if (!message) return "Não foi possível completar a solicitação.";
@@ -54,6 +55,10 @@ function mockResponse(data) {
 }
 
 async function request(path, options = {}) {
+  if (STATIC_DEMO) {
+    const { staticDemoRequest } = await import("./staticDemo.js");
+    return staticDemoRequest(path, options);
+  }
   const token = localStorage.getItem("scomptec_access_token");
   const controller = new AbortController();
   const abort = () => controller.abort();
@@ -99,6 +104,8 @@ async function request(path, options = {}) {
 }
 
 export const api = {
+  getFailureDistribution: (id, days, options = {}) =>
+    request(`/cncs/${encodeURIComponent(id)}/failure-distribution?days=${days}`, options),
   getMachineStatuses: (previous = [], options = {}) =>
     loadMachineStatuses((path) => request(path, options), previous),
   getMachineHistory: (id, params = {}, options = {}) =>

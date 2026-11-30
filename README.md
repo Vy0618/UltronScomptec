@@ -509,6 +509,22 @@ Encerre o frontend anterior antes de usar a mesma porta. No Windows, o launcher 
 
 ### Hospedagem web
 
+#### Demonstração estática na Vercel
+
+Para apresentar a CNC-001 sem backend, o `vercel.json` da raiz configura a instalação em `frontend`, o comando `npm --prefix frontend run build:demo`, a saída `frontend/dist` e as rotas React. Ao importar o repositório na Vercel, mantenha **Root Directory na raiz do repositório (`.`)**. Essa configuração publica uma demonstração estática, sem conexão com máquinas ou banco.
+
+O build inclui `frontend/src/data/staticDemo.json`, com 150 leituras simuladas (50 ocorrências). Histórico e gráfico de setores usam essas mesmas leituras; as categorias são calculadas pelos sinais da IHM/CLP. Os filtros de 7/15/30 dias usam a **data de referência fixa da demonstração**, exibida na página, para preservar a distribuição ao longo do tempo. O modo estático não consulta a API e não permite gravações ou autenticação real.
+
+Para gerar os arquivos localmente:
+
+```bash
+npm --prefix frontend run build:demo
+```
+
+Publique **todo o conteúdo de `frontend/dist`**, incluindo `assets`, e não apenas `index.html`. O comando normal `npm --prefix frontend run build` mantém o funcionamento com API. Para uma hospedagem real com backend, altere o Build Command no `vercel.json` para esse comando normal e configure a URL pública da API.
+
+Para atualizar intencionalmente o histórico incluído na apresentação, com a API local em execução, execute `.venv/bin/python tools/exportarDemoEstatica.py` e gere um novo build. O exportador seleciona somente os registros de simulação da CNC-001 e não copia usuários, credenciais ou leituras de produção.
+
 Na hospedagem web, execute `npm --prefix frontend run build`, sirva `frontend/dist` e configure o servidor HTTP para encaminhar `/api/` ao FastAPI e devolver `index.html` nas rotas da aplicação (como `/maquinas/CNC-001`). Use HTTPS, compressão e cache dos assets com hash; o HTML deve ser revalidado para receber versões novas. `vite preview` é usado para conferência local, não para hospedagem de produção. Se a API estiver em outro domínio, configure sua URL absoluta em `VITE_API_BASE_URL` e a origem web em `CORS_ORIGINS`.
 
 ### Aplicativo desktop (Electron)

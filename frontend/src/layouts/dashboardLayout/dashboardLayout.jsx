@@ -6,6 +6,8 @@ import Breadcrumb from "../../components/breadcrumb/breadcrumb";
 import ToastCenter from "../../components/toastCenter/toastCenter";
 import ConnectionNotice from "../../components/connectionNotice/connectionNotice";
 import { usePreferences } from "../../services/preferences";
+import { STATIC_DEMO } from "../../services/api";
+import { STATIC_DEMO_DATE } from "../../services/staticDemo";
 
 export default function DashboardLayout() {
   const preferences = usePreferences();
@@ -31,6 +33,7 @@ export default function DashboardLayout() {
           <div className="mb-4 sm:mb-6">
             <Breadcrumb />
           </div>
+          {STATIC_DEMO && <p className="mb-6 rounded-xl border border-accent/20 bg-accent/5 p-3 text-xs text-text-muted">Demonstração estática · Dados simulados da CNC-001 · Referência: {STATIC_DEMO_DATE} (Brasília). Histórico e gráficos usam a mesma base; não há conexão com a máquina.</p>}
           <Outlet />
         </main>
       </div>

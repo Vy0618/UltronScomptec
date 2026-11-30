@@ -8,7 +8,8 @@ import Pagination from "../../components/pagination/pagination";
 import { useMonitoring } from "../../contexts/monitoringContext";
 import { useApiQuery } from "../../hooks/useApiQuery";
 import { readingEvent } from "../../services/telemetry";
-import api from "../../services/api";
+import api, { STATIC_DEMO } from "../../services/api";
+import { STATIC_DEMO_REFERENCE } from "../../services/staticDemo";
 
 const PAGE_SIZE = 30;
 export default function History() {
@@ -17,7 +18,7 @@ export default function History() {
   const [statusFilter, setStatusFilter] = useState("");
   const [viewMode, setViewMode] = useState("cards");
   const [page, setPage] = useState(1);
-  const [snapshot, setSnapshot] = useState(() => new Date().toISOString());
+  const [snapshot, setSnapshot] = useState(() => STATIC_DEMO ? STATIC_DEMO_REFERENCE : new Date().toISOString());
   const params = {
     page,
     limit: PAGE_SIZE,
@@ -54,7 +55,7 @@ export default function History() {
     (event) => !statusFilter || event.status === statusFilter,
   );
   const refresh = () => {
-    setSnapshot(new Date().toISOString());
+    setSnapshot(STATIC_DEMO ? STATIC_DEMO_REFERENCE : new Date().toISOString());
     setPage(1);
   };
 
@@ -64,7 +65,7 @@ export default function History() {
         <div>
           <h1 className="text-2xl font-extrabold">Histórico de Leituras</h1>
           <p className="mt-1 text-sm text-text-muted">
-            Histórico paginado do banco. Cada leitura registra os estados
+            {STATIC_DEMO ? "Histórico simulado incluído na demonstração." : "Histórico paginado do banco."} Cada leitura registra os estados
             observados da CNC.
           </p>
         </div>

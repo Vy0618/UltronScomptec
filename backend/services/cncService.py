@@ -16,6 +16,7 @@ from services.eventRepository import event_table, ordered_query, observation, la
 from services.utilization import calculate_utilization
 from services.machineState import derive_diagnostics
 from services.signalOutputs import derive_signal_outputs
+from services.failureDistribution import summarize_failures
 
 router = APIRouter(prefix="/cncs", tags=["CNC"])
 
@@ -156,6 +157,19 @@ def history_response(db, cnc_id, start, end, page, limit):
     for item in items:
         item.signal_outputs = derive_signal_outputs(item)
     return TelemetryHistoryResponse(items=items, total=total, page=page, limit=limit)
+
+
+@router.get("/{cnc_id}/failure-distribution")
+def get_failure_distribution(cnc_id: str, days: int = Query(default=30, ge=1, le=90), db: Session = Depends(get_db)):
+    cnc = get_cnc_or_404(db, cnc_id)
+    end = utcnow()
+    start = end - timedelta(days=days)
+    table = event_table(cnc_id)
+    readings = db.execute(select(table.c.digital_signals, table.c.extra_signals).where(
+        table.c.timestamp >= start, table.c.timestamp <= end,
+    ).order_by(table.c.timestamp, table.c.received_at, table.c.generation, table.c.arrival_order, table.c.id).execution_options(yield_per=500))
+    return {"machine_id": cnc.id, "code": cnc.code, "days": days,
+            **summarize_failures(readings)}
 
 
 @router.get("/{cnc_id}/incidents", dependencies=[Depends(get_current_user)])

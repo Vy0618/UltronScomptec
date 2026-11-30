@@ -1,0 +1,1605 @@
+{
+  "asOf": "2026-11-26T17:01:42Z",
+  "readings": [
+    {
+      "timestamp": "2026-11-25T23:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-00"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-25T23:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-00"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-25T09:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-01"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-25T09:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-01"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-24T19:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-02"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-24T19:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-02"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-24T05:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-03"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-24T05:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-03"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-23T15:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-04"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-23T15:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-04"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-23T01:00:05Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-05"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-23T01:00:00Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-05"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-22T11:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-06"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-22T11:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-06"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-21T21:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-07"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-21T21:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-07"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-21T07:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-08"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-21T07:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-08"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-20T17:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-09"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-20T17:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-09"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-20T03:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-10"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-20T03:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-10"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-19T13:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-11"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-19T13:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-11"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-18T23:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-12"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-18T23:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-12"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-18T09:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-13"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-18T09:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-13"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-17T19:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-14"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-17T19:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-14"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-17T05:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-15"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-17T05:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-15"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-16T15:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-16"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-16T15:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-16"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-16T01:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-17"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-16T01:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-17"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-15T11:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-18"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-15T11:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-18"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-14T21:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-19"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-14T21:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-19"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-14T07:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-20"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-14T07:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-20"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-13T17:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-21"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-13T17:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-21"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-13T03:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-22"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-13T03:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-22"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-12T13:00:05Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-23"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-12T13:00:00Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-23"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-11T23:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-24"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-11T23:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-24"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-11T09:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-25"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-11T09:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-25"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T19:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-26"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T19:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-26"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T05:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-27"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T05:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-27"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-09T15:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-28"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-09T15:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-28"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-09T01:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-29"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-09T01:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-29"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-08T11:00:05Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-30"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-08T11:00:00Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-30"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-07T21:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-31"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-07T21:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-31"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-07T07:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-32"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-07T07:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-32"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-06T17:00:05Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-33"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-06T17:00:00Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-33"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-06T03:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-34"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-06T03:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-34"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-05T13:00:05Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-35"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-05T13:00:00Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-35"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-04T23:00:05Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-36"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-04T23:00:00Z",
+      "states": {
+        "ativo": true,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-36"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-04T09:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-37"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-04T09:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-37"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-03T19:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-38"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-03T19:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-38"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-03T05:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-39"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-03T05:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-39"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-02T15:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-40"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-02T15:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-40"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-02T01:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-41"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-02T01:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-41"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-01T11:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-42"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-01T11:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-42"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-31T21:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-43"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-31T21:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-43"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-31T07:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-44"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-31T07:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-44"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-30T17:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-45"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-30T17:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-45"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-30T03:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-46"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-30T03:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-46"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-29T13:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-47"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-29T13:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-47"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-28T23:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-48"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-28T23:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": false,
+        "motor_ligado": false,
+        "alarme": true,
+        "porta_aberta": false
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-48"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-28T09:00:05Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-49"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-28T09:00:00Z",
+      "states": {
+        "ativo": false,
+        "inativo": true,
+        "emergencia": true,
+        "motor_ligado": false,
+        "alarme": false,
+        "porta_aberta": true
+      },
+      "extra_signals": {
+        "simulated_failure": {
+          "occurrence_id": "demo-failure-2026-11-26-49"
+        }
+      }
+    }
+  ]
+}

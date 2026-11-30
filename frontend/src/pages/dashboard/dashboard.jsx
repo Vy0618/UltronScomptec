@@ -13,12 +13,13 @@ import MachineCard from "../../components/machineCard/machineCard";
 import AlertCard from "../../components/alertCard/alertCard";
 import OccurrenceCard from "../../components/occurrenceCard/occurrenceCard";
 import DeferredHealth from "../../components/charts/deferredHealth";
+import FailureDistribution from "../../components/charts/failureDistribution";
 import EmptyState from "../../components/emptyState/emptyState";
 import { useMachines, useDashboardSummary } from "../../hooks/useMachines";
 import { useAlerts } from "../../hooks/useAlerts";
 import { useMonitoring, SCOPE_TYPES } from "../../contexts/monitoringContext";
 
-import api from "../../services/api";
+import api, { STATIC_DEMO } from "../../services/api";
 import { useApiQuery } from "../../hooks/useApiQuery";
 import { readingEvent } from "../../services/telemetry";
 import FleetSignalOutputs from "../../components/signalOutputs/fleetSignalOutputs";
@@ -119,7 +120,7 @@ export default function Dashboard() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
               </span>
-              TEMPO REAL
+              {STATIC_DEMO ? "DEMONSTRAÇÃO" : "TEMPO REAL"}
             </span>
           </div>
           <p className="mt-1 text-xs text-text-muted">
@@ -272,6 +273,8 @@ export default function Dashboard() {
           />
         </div>
       </section>
+
+      <FailureDistribution />
 
       {/* Main Charts & Attention Section */}
       <div className="grid gap-6 xl:grid-cols-3">

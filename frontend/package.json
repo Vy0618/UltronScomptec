@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build --configLoader native",
+    "build:demo": "vite build --configLoader native --mode demo",
     "build:electron": "vite build --configLoader native --mode electron",
     "lint": "oxlint",
     "test": "node --test --test-isolation=none src/services/*.test.js src/pages/admin/adminModel.test.js",
